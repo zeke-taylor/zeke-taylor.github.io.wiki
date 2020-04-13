@@ -1,1 +1,0 @@
-[Biography](https://github.com/zeke-taylor/zeke-taylor.github.io/wiki/Zeke-Taylor#biography)
